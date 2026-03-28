@@ -1,5 +1,7 @@
 # Benchmarking Dimensionality Reduction Techniques on Chemical Datasets
 
+## This repository is outdated and no longer supported. For visualization methods for chemical datasets, please use [AxelRolov/cdr_bench](https://github.com/AxelRolov/cdr_bench).
+
 ## Introduction
 This repository contains the data and scripts required to reproduce the results presented in our paper on benchmarking dimensionality reduction techniques applied to chemical datasets.
 The datasets used for dimensionality reduction and optimization results are available on [Zenodo](https://doi.org/10.5281/zenodo.13752690)
